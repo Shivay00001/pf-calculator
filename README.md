@@ -1,5 +1,7 @@
 # PF Calculator (EPF / EPS / EDLI)
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Employee 12% + employer 12% (3.67% EPF + 8.33% EPS) on PF wages (basic + DA), wage ceiling Rs 25,000/month, plus employer EDLI 0.5% + admin 0.5%. Monthly + annual break-up and a corpus projection. **Estimate only — verify on epfindia.gov.in.**
 
 ## Run
